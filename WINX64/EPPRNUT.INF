@@ -1,0 +1,256 @@
+; Copyright (C) SEIKO EPSON CORPORATION 2015. All rights reserved.
+; 
+[Version]
+Signature       = "$Windows NT$"
+Provider        = %EPSON%
+ClassGUID       = {36FC9E60-C465-11CF-8056-444553540000}
+Class           = USB
+DriverVer=03/30/2017,1.2.0.7
+CatalogFile      = EPPRNUT.CAT
+
+
+[Manufacturer]
+%EPSON% = EPSON,NTamd64
+
+
+[DestinationDirs]
+DefaultDestDir=11
+
+
+[SourceDisksNames]
+1=%DISKLABEL%,,
+
+
+[SourceDisksFiles]
+
+
+[EPSON]
+"EPSON Printer Utility 0069"=EPPRNUT_Install, USB\vid_04b8&pid_0069&mi_01
+"EPSON Printer Utility 0072"=EPPRNUT_Install, USB\vid_04b8&pid_0072&mi_01
+"EPSON Printer Utility 1103"=EPPRNUT_Install, USB\vid_04b8&pid_1103&mi_03
+"EPSON Printer Utility 1104"=EPPRNUT_Install, USB\vid_04b8&pid_1104&mi_03
+"EPSON Printer Utility 1109"=EPPRNUT_Install, USB\vid_04b8&pid_1109&mi_03
+"EPSON Printer Utility 1109"=EPPRNUT_Install, USB\vid_04b8&pid_1109&mi_04
+"EPSON Printer Utility 1109"=EPPRNUT_Install, USB\vid_04b8&pid_1109&mi_05
+"EPSON Printer Utility 110A"=EPPRNUT_Install, USB\vid_04b8&pid_110A&mi_03
+"EPSON Printer Utility 110A"=EPPRNUT_Install, USB\vid_04b8&pid_110A&mi_04
+"EPSON Printer Utility 110A"=EPPRNUT_Install, USB\vid_04b8&pid_110A&mi_05
+"EPSON Printer Utility 110C"=EPPRNUT_Install, USB\vid_04b8&pid_110C&mi_03
+"EPSON Printer Utility 110C"=EPPRNUT_Install, USB\vid_04b8&pid_110C&mi_04
+"EPSON Printer Utility 110C"=EPPRNUT_Install, USB\vid_04b8&pid_110C&mi_05
+"EPSON Printer Utility 110D"=EPPRNUT_Install, USB\vid_04b8&pid_110D&mi_03
+"EPSON Printer Utility 110D"=EPPRNUT_Install, USB\vid_04b8&pid_110D&mi_04
+"EPSON Printer Utility 110D"=EPPRNUT_Install, USB\vid_04b8&pid_110D&mi_05
+"EPSON Printer Utility 110B"=EPPRNUT_Install, USB\vid_04b8&pid_110B&mi_03
+"EPSON Printer Utility 110B"=EPPRNUT_Install, USB\vid_04b8&pid_110B&mi_05
+"EPSON Printer Utility 110B"=EPPRNUT_Install, USB\vid_04b8&pid_110B&mi_06
+"EPSON Printer Utility 1108"=EPPRNUT_Install, USB\vid_04b8&pid_1108&mi_03
+"EPSON Printer Utility 1108"=EPPRNUT_Install, USB\vid_04b8&pid_1108&mi_04
+"EPSON Printer Utility 1108"=EPPRNUT_Install, USB\vid_04b8&pid_1108&mi_05
+"EPSON Printer Utility 110E"=EPPRNUT_Install, USB\vid_04b8&pid_110E&mi_02
+"EPSON Printer Utility 0082"=EPPRNUT_Install, USB\vid_04b8&pid_0082&mi_01
+"EPSON Printer Utility 0087"=EPPRNUT_Install, USB\vid_04b8&pid_0087&mi_01
+"EPSON Printer Utility 008B"=EPPRNUT_Install, USB\vid_04b8&pid_008B&mi_02
+"EPSON Printer Utility 009E"=EPPRNUT_Install, USB\vid_04b8&pid_009E&mi_02
+
+"EPSON Printer Utility 00A0"=EPPRNUT_Install, USB\vid_04b8&pid_00A0&mi_02
+"EPSON Printer Utility 00A1"=EPPRNUT_Install, USB\vid_04b8&pid_00A1&mi_02
+"EPSON Printer Utility 00A2"=EPPRNUT_Install, USB\vid_04b8&pid_00A2&mi_02
+
+"EPSON Printer Utility 1112"=EPPRNUT_Install, USB\vid_04b8&pid_1112&mi_05
+"EPSON Printer Utility 1112"=EPPRNUT_Install, USB\vid_04b8&pid_1112&mi_06
+"EPSON Printer Utility 1114"=EPPRNUT_Install, USB\vid_04b8&pid_1114&mi_04
+"EPSON Printer Utility 1115"=EPPRNUT_Install, USB\vid_04b8&pid_1115&mi_04
+"EPSON Printer Utility 1117"=EPPRNUT_Install, USB\vid_04b8&pid_1117&mi_04
+"EPSON Printer Utility 1117"=EPPRNUT_Install, USB\vid_04b8&pid_1117&mi_05
+"EPSON Printer Utility 1117"=EPPRNUT_Install, USB\vid_04b8&pid_1117&mi_06
+"EPSON Printer Utility 1118"=EPPRNUT_Install, USB\vid_04b8&pid_1118&mi_04
+"EPSON Printer Utility 1118"=EPPRNUT_Install, USB\vid_04b8&pid_1118&mi_05
+"EPSON Printer Utility 1118"=EPPRNUT_Install, USB\vid_04b8&pid_1118&mi_06
+"EPSON Printer Utility 1119"=EPPRNUT_Install, USB\vid_04b8&pid_1119&mi_04
+"EPSON Printer Utility 1119"=EPPRNUT_Install, USB\vid_04b8&pid_1119&mi_05
+"EPSON Printer Utility 1119"=EPPRNUT_Install, USB\vid_04b8&pid_1119&mi_06
+"EPSON Printer Utility 111A"=EPPRNUT_Install, USB\vid_04b8&pid_111A&mi_04
+"EPSON Printer Utility 111A"=EPPRNUT_Install, USB\vid_04b8&pid_111A&mi_05
+"EPSON Printer Utility 111A"=EPPRNUT_Install, USB\vid_04b8&pid_111A&mi_06
+"EPSON Printer Utility 111B"=EPPRNUT_Install, USB\vid_04b8&pid_111B&mi_04
+"EPSON Printer Utility 111B"=EPPRNUT_Install, USB\vid_04b8&pid_111B&mi_05
+"EPSON Printer Utility 111B"=EPPRNUT_Install, USB\vid_04b8&pid_111B&mi_06
+"EPSON Printer Utility 111D"=EPPRNUT_Install, USB\vid_04b8&pid_111D&mi_02
+"EPSON Printer Utility 111E"=EPPRNUT_Install, USB\vid_04b8&pid_111E&mi_04
+"EPSON Printer Utility 1121"=EPPRNUT_Install, USB\vid_04b8&pid_1121&mi_04
+"EPSON Printer Utility 1123"=EPPRNUT_Install, USB\vid_04b8&pid_1123&mi_04
+"EPSON Printer Utility 1123"=EPPRNUT_Install, USB\vid_04b8&pid_1123&mi_05
+"EPSON Printer Utility 1123"=EPPRNUT_Install, USB\vid_04b8&pid_1123&mi_06
+"EPSON Printer Utility 1124"=EPPRNUT_Install, USB\vid_04b8&pid_1124&mi_03
+"EPSON Printer Utility 1125"=EPPRNUT_Install, USB\vid_04b8&pid_1125&mi_05
+"EPSON Printer Utility 1125"=EPPRNUT_Install, USB\vid_04b8&pid_1125&mi_06
+"EPSON Printer Utility 1126"=EPPRNUT_Install, USB\vid_04b8&pid_1126&mi_05
+"EPSON Printer Utility 1126"=EPPRNUT_Install, USB\vid_04b8&pid_1126&mi_06
+"EPSON Printer Utility 1127"=EPPRNUT_Install, USB\vid_04b8&pid_1127&mi_05
+"EPSON Printer Utility 1127"=EPPRNUT_Install, USB\vid_04b8&pid_1127&mi_06
+"EPSON Printer Utility 1129"=EPPRNUT_Install, USB\vid_04b8&pid_1129&mi_04
+"EPSON Printer Utility 1129"=EPPRNUT_Install, USB\vid_04b8&pid_1129&mi_05
+"EPSON Printer Utility 112A"=EPPRNUT_Install, USB\vid_04b8&pid_112A&mi_04
+"EPSON Printer Utility 112A"=EPPRNUT_Install, USB\vid_04b8&pid_112A&mi_05
+"EPSON Printer Utility 112A"=EPPRNUT_Install, USB\vid_04b8&pid_112A&mi_06
+"EPSON Printer Utility 112B"=EPPRNUT_Install, USB\vid_04b8&pid_112B&mi_04
+"EPSON Printer Utility 112B"=EPPRNUT_Install, USB\vid_04b8&pid_112B&mi_05
+"EPSON Printer Utility 112B"=EPPRNUT_Install, USB\vid_04b8&pid_112B&mi_06
+"EPSON Printer Utility 112C"=EPPRNUT_Install, USB\vid_04b8&pid_112C&mi_04
+"EPSON Printer Utility 112C"=EPPRNUT_Install, USB\vid_04b8&pid_112C&mi_05
+"EPSON Printer Utility 112C"=EPPRNUT_Install, USB\vid_04b8&pid_112C&mi_06
+"EPSON Printer Utility 112D"=EPPRNUT_Install, USB\vid_04b8&pid_112D&mi_05
+"EPSON Printer Utility 112D"=EPPRNUT_Install, USB\vid_04b8&pid_112D&mi_06
+"EPSON Printer Utility 112E"=EPPRNUT_Install, USB\vid_04b8&pid_112E&mi_05
+"EPSON Printer Utility 112E"=EPPRNUT_Install, USB\vid_04b8&pid_112E&mi_06
+"EPSON Printer Utility 112F"=EPPRNUT_Install, USB\vid_04b8&pid_112F&mi_05
+"EPSON Printer Utility 112F"=EPPRNUT_Install, USB\vid_04b8&pid_112F&mi_06
+"EPSON Printer Utility 1130"=EPPRNUT_Install, USB\vid_04b8&pid_1130&mi_03
+"EPSON Printer Utility 1130"=EPPRNUT_Install, USB\vid_04b8&pid_1130&mi_04
+"EPSON Printer Utility 1130"=EPPRNUT_Install, USB\vid_04b8&pid_1130&mi_05
+"EPSON Printer Utility 1131"=EPPRNUT_Install, USB\vid_04b8&pid_1131&mi_04
+"EPSON Printer Utility 1131"=EPPRNUT_Install, USB\vid_04b8&pid_1131&mi_05
+"EPSON Printer Utility 1131"=EPPRNUT_Install, USB\vid_04b8&pid_1131&mi_06
+"EPSON Printer Utility 1132"=EPPRNUT_Install, USB\vid_04b8&pid_1132&mi_04
+"EPSON Printer Utility 1132"=EPPRNUT_Install, USB\vid_04b8&pid_1132&mi_05
+"EPSON Printer Utility 1132"=EPPRNUT_Install, USB\vid_04b8&pid_1132&mi_06
+"EPSON Printer Utility 1133"=EPPRNUT_Install, USB\vid_04b8&pid_1133&mi_04
+"EPSON Printer Utility 1133"=EPPRNUT_Install, USB\vid_04b8&pid_1133&mi_05
+"EPSON Printer Utility 1133"=EPPRNUT_Install, USB\vid_04b8&pid_1133&mi_06
+"EPSON Printer Utility 1134"=EPPRNUT_Install, USB\vid_04b8&pid_1134&mi_04
+"EPSON Printer Utility 1134"=EPPRNUT_Install, USB\vid_04b8&pid_1134&mi_05
+"EPSON Printer Utility 1134"=EPPRNUT_Install, USB\vid_04b8&pid_1134&mi_06
+
+"EPSON Printer Utility 1136"=EPPRNUT_Install, USB\vid_04b8&pid_1136&mi_03
+"EPSON Printer Utility 1136"=EPPRNUT_Install, USB\vid_04b8&pid_1136&mi_04
+"EPSON Printer Utility 1136"=EPPRNUT_Install, USB\vid_04b8&pid_1136&mi_05
+"EPSON Printer Utility 1137"=EPPRNUT_Install, USB\vid_04b8&pid_1137&mi_03
+"EPSON Printer Utility 1137"=EPPRNUT_Install, USB\vid_04b8&pid_1137&mi_04
+"EPSON Printer Utility 1137"=EPPRNUT_Install, USB\vid_04b8&pid_1137&mi_05
+"EPSON Printer Utility 1138"=EPPRNUT_Install, USB\vid_04b8&pid_1138&mi_04
+"EPSON Printer Utility 1138"=EPPRNUT_Install, USB\vid_04b8&pid_1138&mi_05
+
+[EPSON.NTamd64]
+"EPSON Printer Utility 0069"=EPPRNUT_Install, USB\vid_04b8&pid_0069&mi_01
+"EPSON Printer Utility 0072"=EPPRNUT_Install, USB\vid_04b8&pid_0072&mi_01
+"EPSON Printer Utility 1103"=EPPRNUT_Install, USB\vid_04b8&pid_1103&mi_03
+"EPSON Printer Utility 1104"=EPPRNUT_Install, USB\vid_04b8&pid_1104&mi_03
+"EPSON Printer Utility 1109"=EPPRNUT_Install, USB\vid_04b8&pid_1109&mi_03
+"EPSON Printer Utility 1109"=EPPRNUT_Install, USB\vid_04b8&pid_1109&mi_04
+"EPSON Printer Utility 1109"=EPPRNUT_Install, USB\vid_04b8&pid_1109&mi_05
+"EPSON Printer Utility 110A"=EPPRNUT_Install, USB\vid_04b8&pid_110A&mi_03
+"EPSON Printer Utility 110A"=EPPRNUT_Install, USB\vid_04b8&pid_110A&mi_04
+"EPSON Printer Utility 110A"=EPPRNUT_Install, USB\vid_04b8&pid_110A&mi_05
+"EPSON Printer Utility 110C"=EPPRNUT_Install, USB\vid_04b8&pid_110C&mi_03
+"EPSON Printer Utility 110C"=EPPRNUT_Install, USB\vid_04b8&pid_110C&mi_04
+"EPSON Printer Utility 110C"=EPPRNUT_Install, USB\vid_04b8&pid_110C&mi_05
+"EPSON Printer Utility 110D"=EPPRNUT_Install, USB\vid_04b8&pid_110D&mi_03
+"EPSON Printer Utility 110D"=EPPRNUT_Install, USB\vid_04b8&pid_110D&mi_04
+"EPSON Printer Utility 110D"=EPPRNUT_Install, USB\vid_04b8&pid_110D&mi_05
+"EPSON Printer Utility 110B"=EPPRNUT_Install, USB\vid_04b8&pid_110B&mi_03
+"EPSON Printer Utility 110B"=EPPRNUT_Install, USB\vid_04b8&pid_110B&mi_05
+"EPSON Printer Utility 110B"=EPPRNUT_Install, USB\vid_04b8&pid_110B&mi_06
+"EPSON Printer Utility 1108"=EPPRNUT_Install, USB\vid_04b8&pid_1108&mi_03
+"EPSON Printer Utility 1108"=EPPRNUT_Install, USB\vid_04b8&pid_1108&mi_04
+"EPSON Printer Utility 1108"=EPPRNUT_Install, USB\vid_04b8&pid_1108&mi_05
+"EPSON Printer Utility 110E"=EPPRNUT_Install, USB\vid_04b8&pid_110E&mi_02
+"EPSON Printer Utility 0082"=EPPRNUT_Install, USB\vid_04b8&pid_0082&mi_01
+"EPSON Printer Utility 0087"=EPPRNUT_Install, USB\vid_04b8&pid_0087&mi_01
+"EPSON Printer Utility 008B"=EPPRNUT_Install, USB\vid_04b8&pid_008B&mi_02
+"EPSON Printer Utility 009E"=EPPRNUT_Install, USB\vid_04b8&pid_009E&mi_02
+
+"EPSON Printer Utility 00A0"=EPPRNUT_Install, USB\vid_04b8&pid_00A0&mi_02
+"EPSON Printer Utility 00A1"=EPPRNUT_Install, USB\vid_04b8&pid_00A1&mi_02
+"EPSON Printer Utility 00A2"=EPPRNUT_Install, USB\vid_04b8&pid_00A2&mi_02
+
+"EPSON Printer Utility 1112"=EPPRNUT_Install, USB\vid_04b8&pid_1112&mi_05
+"EPSON Printer Utility 1112"=EPPRNUT_Install, USB\vid_04b8&pid_1112&mi_06
+"EPSON Printer Utility 1114"=EPPRNUT_Install, USB\vid_04b8&pid_1114&mi_04
+"EPSON Printer Utility 1115"=EPPRNUT_Install, USB\vid_04b8&pid_1115&mi_04
+"EPSON Printer Utility 1117"=EPPRNUT_Install, USB\vid_04b8&pid_1117&mi_04
+"EPSON Printer Utility 1117"=EPPRNUT_Install, USB\vid_04b8&pid_1117&mi_05
+"EPSON Printer Utility 1117"=EPPRNUT_Install, USB\vid_04b8&pid_1117&mi_06
+"EPSON Printer Utility 1118"=EPPRNUT_Install, USB\vid_04b8&pid_1118&mi_04
+"EPSON Printer Utility 1118"=EPPRNUT_Install, USB\vid_04b8&pid_1118&mi_05
+"EPSON Printer Utility 1118"=EPPRNUT_Install, USB\vid_04b8&pid_1118&mi_06
+"EPSON Printer Utility 1119"=EPPRNUT_Install, USB\vid_04b8&pid_1119&mi_04
+"EPSON Printer Utility 1119"=EPPRNUT_Install, USB\vid_04b8&pid_1119&mi_05
+"EPSON Printer Utility 1119"=EPPRNUT_Install, USB\vid_04b8&pid_1119&mi_06
+"EPSON Printer Utility 111A"=EPPRNUT_Install, USB\vid_04b8&pid_111A&mi_04
+"EPSON Printer Utility 111A"=EPPRNUT_Install, USB\vid_04b8&pid_111A&mi_05
+"EPSON Printer Utility 111A"=EPPRNUT_Install, USB\vid_04b8&pid_111A&mi_06
+"EPSON Printer Utility 111B"=EPPRNUT_Install, USB\vid_04b8&pid_111B&mi_04
+"EPSON Printer Utility 111B"=EPPRNUT_Install, USB\vid_04b8&pid_111B&mi_05
+"EPSON Printer Utility 111B"=EPPRNUT_Install, USB\vid_04b8&pid_111B&mi_06
+"EPSON Printer Utility 111D"=EPPRNUT_Install, USB\vid_04b8&pid_111D&mi_02
+"EPSON Printer Utility 111E"=EPPRNUT_Install, USB\vid_04b8&pid_111E&mi_04
+"EPSON Printer Utility 1121"=EPPRNUT_Install, USB\vid_04b8&pid_1121&mi_04
+"EPSON Printer Utility 1123"=EPPRNUT_Install, USB\vid_04b8&pid_1123&mi_04
+"EPSON Printer Utility 1123"=EPPRNUT_Install, USB\vid_04b8&pid_1123&mi_05
+"EPSON Printer Utility 1123"=EPPRNUT_Install, USB\vid_04b8&pid_1123&mi_06
+"EPSON Printer Utility 1124"=EPPRNUT_Install, USB\vid_04b8&pid_1124&mi_03
+"EPSON Printer Utility 1125"=EPPRNUT_Install, USB\vid_04b8&pid_1125&mi_05
+"EPSON Printer Utility 1125"=EPPRNUT_Install, USB\vid_04b8&pid_1125&mi_06
+"EPSON Printer Utility 1126"=EPPRNUT_Install, USB\vid_04b8&pid_1126&mi_05
+"EPSON Printer Utility 1126"=EPPRNUT_Install, USB\vid_04b8&pid_1126&mi_06
+"EPSON Printer Utility 1127"=EPPRNUT_Install, USB\vid_04b8&pid_1127&mi_05
+"EPSON Printer Utility 1127"=EPPRNUT_Install, USB\vid_04b8&pid_1127&mi_06
+"EPSON Printer Utility 1129"=EPPRNUT_Install, USB\vid_04b8&pid_1129&mi_04
+"EPSON Printer Utility 1129"=EPPRNUT_Install, USB\vid_04b8&pid_1129&mi_05
+"EPSON Printer Utility 112A"=EPPRNUT_Install, USB\vid_04b8&pid_112A&mi_04
+"EPSON Printer Utility 112A"=EPPRNUT_Install, USB\vid_04b8&pid_112A&mi_05
+"EPSON Printer Utility 112A"=EPPRNUT_Install, USB\vid_04b8&pid_112A&mi_06
+"EPSON Printer Utility 112B"=EPPRNUT_Install, USB\vid_04b8&pid_112B&mi_04
+"EPSON Printer Utility 112B"=EPPRNUT_Install, USB\vid_04b8&pid_112B&mi_05
+"EPSON Printer Utility 112B"=EPPRNUT_Install, USB\vid_04b8&pid_112B&mi_06
+"EPSON Printer Utility 112C"=EPPRNUT_Install, USB\vid_04b8&pid_112C&mi_04
+"EPSON Printer Utility 112C"=EPPRNUT_Install, USB\vid_04b8&pid_112C&mi_05
+"EPSON Printer Utility 112C"=EPPRNUT_Install, USB\vid_04b8&pid_112C&mi_06
+"EPSON Printer Utility 112D"=EPPRNUT_Install, USB\vid_04b8&pid_112D&mi_05
+"EPSON Printer Utility 112D"=EPPRNUT_Install, USB\vid_04b8&pid_112D&mi_06
+"EPSON Printer Utility 112E"=EPPRNUT_Install, USB\vid_04b8&pid_112E&mi_05
+"EPSON Printer Utility 112E"=EPPRNUT_Install, USB\vid_04b8&pid_112E&mi_06
+"EPSON Printer Utility 112F"=EPPRNUT_Install, USB\vid_04b8&pid_112F&mi_05
+"EPSON Printer Utility 112F"=EPPRNUT_Install, USB\vid_04b8&pid_112F&mi_06
+"EPSON Printer Utility 1130"=EPPRNUT_Install, USB\vid_04b8&pid_1130&mi_03
+"EPSON Printer Utility 1130"=EPPRNUT_Install, USB\vid_04b8&pid_1130&mi_04
+"EPSON Printer Utility 1130"=EPPRNUT_Install, USB\vid_04b8&pid_1130&mi_05
+"EPSON Printer Utility 1131"=EPPRNUT_Install, USB\vid_04b8&pid_1131&mi_04
+"EPSON Printer Utility 1131"=EPPRNUT_Install, USB\vid_04b8&pid_1131&mi_05
+"EPSON Printer Utility 1131"=EPPRNUT_Install, USB\vid_04b8&pid_1131&mi_06
+"EPSON Printer Utility 1132"=EPPRNUT_Install, USB\vid_04b8&pid_1132&mi_04
+"EPSON Printer Utility 1132"=EPPRNUT_Install, USB\vid_04b8&pid_1132&mi_05
+"EPSON Printer Utility 1132"=EPPRNUT_Install, USB\vid_04b8&pid_1132&mi_06
+"EPSON Printer Utility 1133"=EPPRNUT_Install, USB\vid_04b8&pid_1133&mi_04
+"EPSON Printer Utility 1133"=EPPRNUT_Install, USB\vid_04b8&pid_1133&mi_05
+"EPSON Printer Utility 1133"=EPPRNUT_Install, USB\vid_04b8&pid_1133&mi_06
+"EPSON Printer Utility 1134"=EPPRNUT_Install, USB\vid_04b8&pid_1134&mi_04
+"EPSON Printer Utility 1134"=EPPRNUT_Install, USB\vid_04b8&pid_1134&mi_05
+"EPSON Printer Utility 1134"=EPPRNUT_Install, USB\vid_04b8&pid_1134&mi_06
+
+"EPSON Printer Utility 1136"=EPPRNUT_Install, USB\vid_04b8&pid_1136&mi_03
+"EPSON Printer Utility 1136"=EPPRNUT_Install, USB\vid_04b8&pid_1136&mi_04
+"EPSON Printer Utility 1136"=EPPRNUT_Install, USB\vid_04b8&pid_1136&mi_05
+"EPSON Printer Utility 1137"=EPPRNUT_Install, USB\vid_04b8&pid_1137&mi_03
+"EPSON Printer Utility 1137"=EPPRNUT_Install, USB\vid_04b8&pid_1137&mi_04
+"EPSON Printer Utility 1137"=EPPRNUT_Install, USB\vid_04b8&pid_1137&mi_05
+"EPSON Printer Utility 1138"=EPPRNUT_Install, USB\vid_04b8&pid_1138&mi_04
+"EPSON Printer Utility 1138"=EPPRNUT_Install, USB\vid_04b8&pid_1138&mi_05
+
+[EPPRNUT_Install]
+CopyFiles=Nothing
+AddReg=Nothing
+
+
+[Nothing]
+
+
+[EPPRNUT_Install.Services]
+AddService = ,2;
+
+; =================== Strings ===================
+
+[Strings]
+EPSON           = "EPSON"
+DISKLABEL       = "EPSON Printer Utility"

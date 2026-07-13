@@ -1,3 +1,42 @@
+# EPSON Print Installer
+
+EPSON 打印机一键安装器集合项目。提供图形化安装界面，内置驱动，自动完成端口创建、驱动安装、打印机添加、共享禁用、默认打印机设置等操作。
+
+## 支持型号
+
+| 分支 | 打印机型号 | 驱动类型 | 状态 |
+|------|-----------|---------|------|
+| [5790](https://github.com/hyx805123/EPSON-C5790a-Printer-Installer/tree/5790) | EPSON WF-C5790a | 通用驱动 | 维护中 |
+| [5890](https://github.com/hyx805123/EPSON-C5790a-Printer-Installer/tree/5890) | EPSON WF-C5890 | PostScript (PS) | 推荐使用 |
+
+## 快速选择
+
+- **要安装 EPSON WF-C5890？** → 切换到 [5890 分支](https://github.com/hyx805123/EPSON-C5790a-Printer-Installer/tree/5890)
+- **要安装 EPSON WF-C5790a？** → 切换到 [5790 分支](https://github.com/hyx805123/EPSON-C5790a-Printer-Installer/tree/5790)
+
+## 通用特性
+
+- 图形化 Tkinter UI，无需命令行操作
+- 驱动内置，单文件 exe 分发
+- 自动清理旧打印机和冲突端口
+- 自动创建 TCP/IP 端口
+- 自动安装并注册打印机驱动
+- 自动添加打印机
+- 自动禁用打印机共享（安全加固）
+- 安装完成后自动设为默认打印机
+- 安装进度实时显示
+- 安装完成后可打印测试页验证
+
+## 运行环境
+
+- Windows 10 / 11 (x64)
+- 需要管理员权限
+
+## Builder & Support
+
+- **Builder**: yingxiang.he
+- **E-Mail**: [yingxiang.he@zkh.com](mailto:yingxiang.he@zkh.com)
+- **Support**: 如安装失败，请通过企业微信联系 **IT小助手** 提交 IT 桌面工单。
 # EPSON WF-C5790a 打印机一键安装程序
 
 ## 软件简介

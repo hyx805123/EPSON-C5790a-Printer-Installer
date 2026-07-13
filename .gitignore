@@ -1,9 +1,3 @@
-# Original full driver package (use C5890_x64 slim version instead)
-C5890/
-
-# Driver files (optional, keep if you want to distribute via git)
-# C5890_x64/
-
 # Python
 __pycache__/
 *.py[cod]
